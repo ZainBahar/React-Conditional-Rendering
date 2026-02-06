@@ -1,0 +1,15 @@
+.true-statement{
+  background-color: green;
+  color: white;
+  padding: 10px;
+  font-family: arial;
+  text-align: center;
+}
+
+.false-statement{
+  background-color: red;
+  color: white;
+  padding: 10px;
+  font-family: georgia;
+  text-align: center;
+}
